@@ -2,7 +2,7 @@
   "rating": 4.9,
   "total": 144,
   "user_ratings_total": 144,
-  "updated": "2026-12-29T14:55:43.775Z",
+  "updated": "2027-01-01T19:46:12.080Z",
   "reviews": [
     {
       "author_name": "jainarym nurgazy",
@@ -21,14 +21,6 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKIUsM5oUxY4CpP-2GP1XuyBwPtzKMdTkJqnz3tZ6EnLQdHYA=s128-c0x00000000-cc-rp-mo"
     },
     {
-      "author_name": "Dijana Z.",
-      "rating": 5,
-      "text": "Wir sind mit dem Service von OnMathe bisher sehr zufrieden. Unser Sohn hat seit einem halben Jahr Nachhilfe in Mathematik und hat sich seitdem um 1 Note verbessert. Er möchte am Ende des Schuljahres gerne die \"Zwei\" erreichen. Die Kommunikation ist super, der Nachhilfelehrer Lennart zuverlässig und sehr gut.\n1000 Dank!",
-      "time": 1793714579,
-      "relative_time_description": "vor einem Monat",
-      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJW3VT-80s5RLLEJfVYEjiRQvaFJhozLf8E4oNSVA0jvtHBbQ=s128-c0x00000000-cc-rp-mo"
-    },
-    {
       "author_name": "Marco Schönberger",
       "rating": 5,
       "text": "Wir sind begeistert! Der Nachhilfeunterricht ist super unkompliziert, professionell und flexibel. Er hat unserer Tochter riesig geholfen. Das hat sich schnell auch in den Noten bemerkbar gemacht: Sie hat sich um 1 bis 2 Stufen verbessert 👍\nVielen Dank für die tolle und verlässliche Unterstützung – absolut empfehlenswert!",
@@ -43,6 +35,14 @@
       "time": 1793098310,
       "relative_time_description": "vor 2 Monaten",
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWfKFgL6oT96zjFTrMcxSzZSiHcf7jM-CwQ8brjsH9YlrGFNnig=s128-c0x00000000-cc-rp-mo"
+    },
+    {
+      "author_name": "Elouise Sophie",
+      "rating": 5,
+      "text": "Sehr gute Erfahrung mit OnMathe!\nIch habe mit OnMathe sehr gute Erfahrungen gemacht. Die Nachhilfe war verständlich und gut auf meine individuellen Fragen und Schwierigkeiten abgestimmt. Dadurch konnte ich den Stoff deutlich besser verstehen und mich gezielt verbessern.\nAuch die Kommunikation war immer freundlich und unkompliziert. Insgesamt hat mir die Nachhilfe sehr weitergeholfen und ich würde OnMathe definitiv weiterempfehlen!",
+      "time": 1788260504,
+      "relative_time_description": "vor 4 Monaten",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIausEi2omRHCk6odIyKYJw53DNWWjE-byklNlXb20HuFy0qXs=s128-c0x00000000-cc-rp-mo"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "rating": 4.9,
   "total": 144,
-  "updated": "2026-12-22T00:27:45.716Z",
+  "updated": "2027-01-01T19:46:12.079Z",
   "reviews": [
     {
       "author_name": "Mathias Wegner",
@@ -46,13 +46,6 @@
       "time": 1794315929
     },
     {
-      "author_name": "Dijana Z.",
-      "author_url": "https://www.google.com/maps/contrib/117329859032667804475/reviews",
-      "rating": 5,
-      "text": "Wir sind mit dem Service von OnMathe bisher sehr zufrieden. Unser Sohn hat seit einem halben Jahr Nachhilfe in Mathematik und hat sich seitdem um 1 Note verbessert. Er möchte am Ende des Schuljahres gerne die \"Zwei\" erreichen. Die Kommunikation ist super, der Nachhilfelehrer Lennart zuverlässig und sehr gut.\n1000 Dank!",
-      "time": 1793714579
-    },
-    {
       "author_name": "Marco Schönberger",
       "author_url": "https://www.google.com/maps/contrib/101408299211527321118/reviews",
       "rating": 5,
@@ -65,6 +58,13 @@
       "rating": 5,
       "text": "Großartige Nachhilfe! Der Erstkontakt lief freundlich ab, alle Infos haben wir bekommen. Preise, das genutzte Remotesystem, Stunden, alles war klar. Unsere Lehrkraft war super, die Aufgaben angepasst und der Unterrichtsstil echt abgewogen. Zu guter Letzt ist unser Kind stabil besser geworden. Vielen lieben Dank!",
       "time": 1793098310
+    },
+    {
+      "author_name": "Elouise Sophie",
+      "author_url": "https://www.google.com/maps/contrib/114552030607883873812/reviews",
+      "rating": 5,
+      "text": "Sehr gute Erfahrung mit OnMathe!\nIch habe mit OnMathe sehr gute Erfahrungen gemacht. Die Nachhilfe war verständlich und gut auf meine individuellen Fragen und Schwierigkeiten abgestimmt. Dadurch konnte ich den Stoff deutlich besser verstehen und mich gezielt verbessern.\nAuch die Kommunikation war immer freundlich und unkompliziert. Insgesamt hat mir die Nachhilfe sehr weitergeholfen und ich würde OnMathe definitiv weiterempfehlen!",
+      "time": 1788260504
     }
   ]
 }
